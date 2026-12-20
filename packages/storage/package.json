@@ -1,0 +1,24 @@
+{
+  "name": "@humanhaunt/storage",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./testing": "./testing/nodeSqliteDriver.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json \u0026\u0026 tsc -p testing/tsconfig.json \u0026\u0026 tsc -p test/tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@humanhaunt/core": "workspace:*",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
